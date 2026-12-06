@@ -1,0 +1,5 @@
+# Nur die oeffentliche Version wird veroeffentlicht - nie die PDFs (sie enthalten Anschrift und Telefon).
+*
+!.gitignore
+!index.html
+!portrait.jpg
